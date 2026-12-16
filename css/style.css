@@ -104,7 +104,7 @@ iframe {
 /* HOME
 ------------------------------- */
 .cover-home {
-    background-image: url(../images/tokyo5.jpg
+    background-image: url(../images/tokyo2.jpg
     );
 }
 .about {
@@ -278,9 +278,16 @@ iframe {
     color: #fff;
 }
 
+      .cl {
+       color: white;
+    }
 /* デスクトップ版
 ------------------------------- */
 @media (min-width: 800px) {
+
+       .cl {
+       color: white;
+    }
     /* 見出し */
     .page-title {
         font-size: 5rem;
@@ -310,7 +317,7 @@ iframe {
 
     /* HOME */
     .cover-home {
-        background-image: url(../images/tokyo5.jpg);
+        background-image: url(../images/tokyo2.jpg);
     }
     .about {
         margin: 4rem auto 0;
