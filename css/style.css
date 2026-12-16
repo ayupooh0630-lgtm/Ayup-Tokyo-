@@ -379,6 +379,9 @@ iframe {
     .sns-item {
         flex: 1;
     }
+    .insta{
+    width: 100px;
+}
 
     /* フッター */
     .page-footer {
